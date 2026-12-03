@@ -380,7 +380,7 @@ function M.install()
 
   -- Client identity. Real values, so version branches take the retail path.
   G.GetLocale = function() return "enUS" end
-  G.GetBuildInfo = function() return "12.1.0", "69000", "22 Aug 2026", 120100, 120100, "12.1.0" end
+  G.GetBuildInfo = function() return "12.1.7", "71240", "1 Dec 2026", 120107, 120107, "12.1.7" end
   G.GetRealmName = function() return "TestRealm" end
   G.GetNormalizedRealmName = function() return "TestRealm" end
   G.UnitName = function(unit) return (unit == "player") and "Tester" or "Unit", "TestRealm" end
